@@ -24,7 +24,8 @@ Smart medicine management system with scheduling and reminders
 
 **Languages & Tools:**  
 - HTML, CSS
-- Python (Flask)  
+- Python (Flask)
+- Java  
 - SQLite
 - Database Management
 - Git & GitHub  
